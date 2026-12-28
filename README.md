@@ -1,7 +1,7 @@
 <a href="https://maher-studio.maher-ahmed.workers.dev/">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.webp">
-    <img src="assets/banner.webp" width="100%" alt="Maher Ahmed, Flutter developer and QA tester. A walk through the rooms of a 3D portfolio museum.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/opening-still.webp">
+    <img src="assets/opening.webp" width="100%" alt="Most developers send a CV. I built a museum. Maher Ahmed, Flutter developer and QA tester. 3 apps on Google Play, 2 packages on pub.dev. Click to visit.">
   </picture>
 </a>
 <br><br>
@@ -12,31 +12,26 @@
   <a href="mailto:maher.ahmed7050@gmail.com"><img src="assets/btn-email.webp" width="32%" alt="Email me"></a>
 </p>
 
-I build Flutter apps and take them all the way to the store: interface, offline storage, APIs, testing and release. **Three are live on Google Play and two of my packages are on pub.dev.**
+I'm **Maher Ahmed**, a Flutter developer and QA tester in Tunis. I take apps all the way to the store: interface, offline storage, APIs, testing and release. I'm open to Flutter and QA roles, on-site or remote, in Arabic, French or English.
 
-I'm based in Tunis and open to Flutter and QA roles, on-site or remote. I work in Arabic, French and English.
+## Three apps, live on Google Play
 
-## Live on Google Play
+<a href="https://play.google.com/store/apps/details?id=tn.sana3.app"><img src="assets/app-sana3.svg" width="100%" alt="Sana3: the cash register for small Tunisian shops. Works fully offline, AES-256 encrypted backups, about 200 automated tests. Open on Google Play."></a>
+
+<a href="https://play.google.com/store/apps/details?id=com.mahertec.auralius"><img src="assets/app-auralius.svg" width="100%" alt="Auralius: scan a label, know if it is right for you. Halal and allergen check, OCR on the phone, field-tested in 5 countries. Open on Google Play."></a>
+
+<a href="https://play.google.com/store/apps/details?id=com.maherahmed.drop"><img src="assets/app-drop.svg" width="100%" alt="Drop: write a thought, then let it go. Nothing saved or sent, guided breathing. Open on Google Play."></a>
+
+## Tools I give away
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=tn.sana3.app"><img src="assets/sana3.webp" width="32%" alt="Sana3: offline cash register for small shops. Open on Google Play."></a>
-  <a href="https://play.google.com/store/apps/details?id=com.mahertec.auralius"><img src="assets/auralius.webp" width="32%" alt="Auralius: AI shopping assistant for halal and allergens. Open on Google Play."></a>
-  <a href="https://play.google.com/store/apps/details?id=com.maherahmed.drop"><img src="assets/drop.webp" width="32%" alt="Drop: let a thought go, then breathe. Open on Google Play."></a>
+  <a href="https://github.com/Maher-Tec/smart_form_guard"><img src="assets/tool-form.svg" width="49%" alt="smart_form_guard: takes users to the form field they need to fix"></a>
+  <a href="https://github.com/Maher-Tec/dart_context_mcp"><img src="assets/tool-context.svg" width="49%" alt="dart_context_mcp: shows AI assistants how a Flutter app fits together"></a>
+  <a href="https://github.com/Maher-Tec/standup"><img src="assets/tool-standup.svg" width="49%" alt="StandUp!: a Windows desktop buddy that makes you move"></a>
+  <a href="https://github.com/Maher-Tec/baddel-app"><img src="assets/tool-baddel.svg" width="49%" alt="Baddel: fixes text typed in the wrong keyboard layout on Windows"></a>
 </p>
 
-- **[Sana3](https://play.google.com/store/apps/details?id=tn.sana3.app)** tracks sales, expenses and customer credit to the millime, with no internet needed. Backups are encrypted with AES-256-GCM, and about 200 automated tests cover the money rules, backups and key screens.
-- **[Auralius](https://play.google.com/store/apps/details?id=com.mahertec.auralius)** reads barcodes and ingredient labels with on-device OCR, then flags halal status and personal allergens. Field-tested in South Korea, Romania, Germany, France and Italy.
-- **[Drop](https://play.google.com/store/apps/details?id=com.maherahmed.drop)** lets you write down a thought and let it go. Nothing you write is saved or sent.
-
-## Open source
-
-| Project | What it does |
-|---|---|
-| [smart_form_guard](https://github.com/Maher-Tec/smart_form_guard) | Flutter form validation that scrolls to the first invalid field and focuses it. On [pub.dev](https://pub.dev/packages/smart_form_guard). |
-| [dart_context_mcp](https://github.com/Maher-Tec/dart_context_mcp) | Gives AI coding assistants structured context on Dart and Flutter projects. Full 160/160 score on [pub.dev](https://pub.dev/packages/dart_context_mcp). |
-| [StandUp!](https://github.com/Maher-Tec/standup) | An animated Windows desktop companion that reminds you to take breaks. |
-| [Baddel](https://github.com/Maher-Tec/baddel-app) | Fixes text typed in the wrong Arabic or English keyboard layout on Windows. |
-| [ScrollGuard](https://github.com/Maher-Tec/scrollguard) | An Android app that interrupts endless scrolling with a calm pause. |
+Get [smart_form_guard](https://pub.dev/packages/smart_form_guard) and [dart_context_mcp](https://pub.dev/packages/dart_context_mcp) on pub.dev, where dart_context_mcp has the full 160/160 score. There is also [ScrollGuard](https://github.com/Maher-Tec/scrollguard), an Android app that interrupts endless scrolling with a calm pause.
 
 ## What I work with
 
@@ -52,5 +47,14 @@ I'm based in Tunis and open to Flutter and QA roles, on-site or remote. I work i
 - **QA intern, ITGate**, May to June 2025. Functional testing of e-commerce web apps, API testing with Postman and Selenium practice.
 
 I have a Bachelor's degree in Computer Science (ISIMG, 2024), the Google IT Support certificate, two IBM Flutter certificates and eight software testing training certificates.
+
+## Before you go
+
+<a href="mailto:maher.ahmed7050@gmail.com">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/chase-still.webp">
+    <img src="assets/chase.webp" width="100%" alt="Leave without hiring me? I will chase you. A 3D Maher runs after you with a sign that says hire me in Arabic.">
+  </picture>
+</a>
 
 **Hiring?** [Read my CV](https://maher-studio.maher-ahmed.workers.dev/assets/Maher_Ahmed_CV.pdf), connect on [LinkedIn](https://www.linkedin.com/in/maher-ahmed-) or write to [maher.ahmed7050@gmail.com](mailto:maher.ahmed7050@gmail.com).
